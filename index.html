@@ -758,8 +758,8 @@ const PROJECTS = [
   {
     name: 'Industrial Sensor Anomaly Detection',
     date: '2026',
-    desc: 'End-to-end ML pipeline detecting early degradation in turbofan engines using NASA C-MAPSS data. Compared Isolation Forest (F1 0.777), One-Class SVM, and Autoencoder — all trained only on healthy data. Live Streamlit dashboard for interactive model comparison.',
-    tags: ['scikit-learn', 'Streamlit', 'IsolationForest', 'Docker'],
+    desc: 'Unsupervised early-degradation detection on NASA C-MAPSS turbofan data. Five detectors (Isolation Forest, One-Class SVM, feedforward / LSTM / Transformer autoencoders) trained only on healthy cycles; cross-subset evaluated on FD001–FD004. SHAP attribution surfaced a mechanistic finding: the model picks up HPC degradation through bypass-duct pressure (P15) before direct HPC sensors drift, and its feature importance progresses from early to late indicators across the engine\'s lifecycle. Shipped as a live Streamlit dashboard with plain-English narratives and a Power BI executive report.',
+    tags: ['PyTorch', 'scikit-learn', 'SHAP', 'Streamlit', 'Power BI', 'Docker'],
     repo: 'https://github.com/Anjanamb/sensor-anomaly-detection',
     demo: 'https://sensor-anomaly-detection-aj.streamlit.app/'
   },
