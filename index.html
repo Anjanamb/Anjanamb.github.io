@@ -756,19 +756,19 @@ const PROJECTS = [
     demo: ''
   },
   {
-    name: 'Industrial Sensor Anomaly Detection',
+    name: 'Sensor Anomaly Detection on C-MAPSS FD004',
     date: '2026',
-    desc: 'Unsupervised early-degradation detection on NASA C-MAPSS turbofan data. Five detectors (Isolation Forest, One-Class SVM, feedforward / LSTM / Transformer autoencoders) trained only on healthy cycles; cross-subset evaluated on FD001–FD004. SHAP attribution surfaced a mechanistic finding: the model picks up HPC degradation through bypass-duct pressure (P15) before direct HPC sensors drift, and its feature importance progresses from early to late indicators across the engine\'s lifecycle. Shipped as a live Streamlit dashboard with plain-English narratives and a Power BI executive report.',
-    tags: ['PyTorch', 'scikit-learn', 'SHAP', 'Streamlit', 'Power BI', 'Docker'],
+    desc: 'Onset-of-degradation detection on NASA C-MAPSS turbofan simulator, done as a learning-first walkthrough. Seven executed Jupyter notebooks take a reader from the raw dataset to two agreeing unsupervised detectors: Isolation Forest (broad early warning, flags all 249 engines with a median lead time of 210 cycles) and DBSCAN (strict late confirmer, 99.5% cycle-level agreement with IF). 20 hypothesis-driven features on 8 signal-carrying sensors; every feature justified with hypothesis, math, and a validation plot.',
+    tags: ['scikit-learn', 'Isolation Forest', 'DBSCAN', 'Jupyter', 'NASA C-MAPSS', 'Docker'],
     repo: 'https://github.com/Anjanamb/sensor-anomaly-detection',
-    demo: 'https://sensor-anomaly-detection-aj.streamlit.app/'
+    demo: ''
   },
   {
-    name: 'Preference-Based Optimisation for TOD Hallucinations',
-    date: '2025',
-    desc: 'Mitigating hallucinations in task-oriented dialogue NLG via DPO. Built a systematic evaluator (spaCy + word vectors + dependency parsing + NER), assembled preference datasets, and showed strict preferences beat gold/random by 4–6× on faithfulness. Lab Rotation 2 at HHU.',
-    tags: ['DPO', 'NLG', 'HuggingFace', 'spaCy'],
-    repo: 'https://github.com/ConvLab/ConvLab-3',
+    name: 'DPO for Hallucination Reduction in Task-Oriented Dialogue NLG',
+    date: '2026',
+    desc: 'Lab Rotation 2 at HHU Düsseldorf, Dialog Systems and Machine Learning group (submitted August 2026). Direct Preference Optimization applied to task-oriented dialogue NLG. Preference pairs come from a programmatic faithfulness scorer (spaCy + dependency parsing + NER) built in the previous rotation. On MultiWOZ 2.1 with an SCGPT base, LR1-labelled preferences beat gold/random baselines by 13-24x on faithfulness at matched hyperparameters. E2E transfer arm reproduces the DataTuner recipe on gpt2-medium then applies DPO with perturbation-based preferences: DK-NLI unfaithfulness 3.38% vs 6.12% SFT (-45% relative) with a BLEU gain. Private repo; 38-page report and slides available on request.',
+    tags: ['DPO', 'NLG', 'HuggingFace', 'PyTorch', 'HPC'],
+    repo: '',
     demo: ''
   },
   {
