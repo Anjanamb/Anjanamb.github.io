@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anjana Bandara — AI/ML Researcher</title>
+<title>Anjana Bandara · AI/ML Researcher</title>
 <meta name="description" content="AI/ML researcher working on dialogue-system hallucination reduction, industrial IoT automation, and applied optimisation. MSc AI & Data Science, HHU Düsseldorf.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -142,7 +142,7 @@
     box-shadow: 0 0 80px rgba(0, 255, 65, 0.06), inset 0 0 60px rgba(0,0,0,0.4);
   }
 
-  /* Hide theme toggle in terminal mode — terminal is its own theme */
+  /* Hide theme toggle in terminal mode; terminal is its own theme */
   body.terminal #themeBtn { display: none; }
 
   header.site {
@@ -631,10 +631,10 @@
     <h1>Anjana Bandara</h1>
     <p class="tag">AI/ML Researcher · MSc AI &amp; Data Science, HHU Düsseldorf · Munich, DE</p>
     <p class="blurb">
-      I build intelligent systems that bridge hardware and software — currently focused on
+      I build intelligent systems that bridge hardware and software. Currently focused on
       <em>reducing hallucinations in task-oriented dialogue</em> via preference-based optimisation,
       <em>industrial IoT automation</em>, and applied ML for time-series problems. Career path:
-      Network Engineer → IoT Automation Developer → AI/ML Researcher.
+      Network Engineer &rarr; IoT Automation Developer &rarr; AI/ML Researcher.
     </p>
     <div class="quick-links">
       <a href="#research">research</a>
@@ -651,7 +651,7 @@
       <div class="focus-tile">
         <div class="icon">// nlp</div>
         <h3>Hallucination reduction in TOD</h3>
-        <p>DPO-based preference optimisation on dialogue NLG models. Strict negatives beat gold/random preferences 4–6× on faithfulness.</p>
+        <p>DPO-based preference optimisation on dialogue NLG models. Programmatically labelled preferences beat gold/random baselines by an order of magnitude on faithfulness.</p>
       </div>
       <div class="focus-tile">
         <div class="icon">// iot</div>
@@ -740,7 +740,7 @@
 // ============================================
 const PROJECTS = [
   {
-    name: 'wattson — DL-aware System Monitor',
+    name: 'wattson: DL-aware System Monitor',
     date: '2026',
     desc: 'Terminal UI (Python · textual) for the system-monitoring bits that matter under deep-learning workloads: GPU utilisation per training job, VRAM, thermals, and a GPU-aware process table that cross-references NVML with psutil. Canvas-style 1 Hz refresh; graceful fallback when no NVIDIA driver is present.',
     tags: ['Python', 'Textual', 'NVML', 'psutil', 'TUI'],
@@ -766,7 +766,7 @@ const PROJECTS = [
   {
     name: 'DPO for Hallucination Reduction in Task-Oriented Dialogue NLG',
     date: '2026',
-    desc: 'Lab Rotation 2 at HHU Düsseldorf, Dialog Systems and Machine Learning group (submitted August 2026). Direct Preference Optimization applied to task-oriented dialogue NLG. Preference pairs come from a programmatic faithfulness scorer (spaCy + dependency parsing + NER) built in the previous rotation. On MultiWOZ 2.1 with an SCGPT base, LR1-labelled preferences beat gold/random baselines by 13-24x on faithfulness at matched hyperparameters. E2E transfer arm reproduces the DataTuner recipe on gpt2-medium then applies DPO with perturbation-based preferences: DK-NLI unfaithfulness 3.38% vs 6.12% SFT (-45% relative) with a BLEU gain. Private repo; 38-page report and slides available on request.',
+    desc: 'Lab Rotation 2 at HHU Düsseldorf, Dialog Systems and Machine Learning group (submitted August 2026). Direct Preference Optimization applied to task-oriented dialogue NLG. Preference pairs come from a programmatic faithfulness scorer (spaCy + dependency parsing + NER) built in the previous rotation. On MultiWOZ 2.1 with an SCGPT base, LR1-labelled preferences beat gold/random baselines by 13-24x on faithfulness at matched hyperparameters. E2E transfer arm reproduces the DataTuner recipe on gpt2-medium then applies DPO with perturbation-based preferences: DK-NLI unfaithfulness 3.38% vs 6.12% SFT (-45% relative) with a BLEU gain. Private repo.',
     tags: ['DPO', 'NLG', 'HuggingFace', 'PyTorch', 'HPC'],
     repo: '',
     demo: ''
@@ -790,17 +790,17 @@ const PROJECTS = [
 ];
 
 const EXPERIENCE = [
-  { when: 'Oct 2025 – Now', role: 'Student Teaching Assistant', org: 'Heinrich Heine University Düsseldorf', desc: '', stack: '' },
-  { when: 'Jul 2025 – Now', role: 'Student Research Assistant (HiWi)', org: 'RIF Institut für Forschung und Transfer e.V., Dortmund', desc: 'Carbon-footprint enterprise app (C# / .NET / WinForms) with OAuth2/Auth0 ingestion. Industrial brewery automation: containerised microservices, time-series sensor regression, Streamlit dashboards, PLC over MQTT (EMQX), FastAPI + InfluxDB replay env.', stack: 'C#, .NET, Python, Docker, FastAPI, InfluxDB, MQTT, Streamlit' },
-  { when: 'Oct 2023 – Sep 2024', role: 'Engineer – Network Solutions', org: 'MillenniumIT ESP, Sri Lanka', desc: 'Designed, deployed, and troubleshot large-scale enterprise networks across Cisco, Fortinet, Dell EMC, Huawei, Juniper, and Aruba stacks.', stack: 'Cisco, Fortinet, Juniper, Huawei, Aruba' },
-  { when: 'Feb 2022 – Aug 2024', role: 'Automation Developer (Node-RED)', org: 'Fiverr · Freelance · Remote', desc: 'Node-RED workflows for IoT data collection and system integration. REST/MQTT/webhook integrations, custom dashboards, modular flow templates.', stack: 'Node-RED, MongoDB, InfluxDB, MQTT, REST' },
-  { when: 'Aug 2023 – Oct 2023', role: 'Visiting Instructor', org: 'University of Moratuwa, Sri Lanka', desc: '', stack: '' },
-  { when: 'Jan 2022 – Jun 2022', role: 'Engineering Trainee', org: 'Sri Lanka Telecom', desc: 'Fiber splicing & OTDR verification, ADSL/FTTH provisioning, WDM/MPLS L2/L3 VPNs, MSAN and eNodeB maintenance.', stack: 'OTDR, TCP/IP, WDM, MPLS' },
+  { when: 'Oct 2025 - Now', role: 'Student Teaching Assistant', org: 'Heinrich Heine University Düsseldorf', desc: '', stack: '' },
+  { when: 'Jul 2025 - Now', role: 'Student Research Assistant (HiWi)', org: 'RIF Institut für Forschung und Transfer e.V., Dortmund', desc: 'Carbon-footprint enterprise app (C# / .NET / WinForms) with OAuth2/Auth0 ingestion. Industrial brewery automation: containerised microservices, time-series sensor regression, Streamlit dashboards, PLC over MQTT (EMQX), FastAPI + InfluxDB replay env.', stack: 'C#, .NET, Python, Docker, FastAPI, InfluxDB, MQTT, Streamlit' },
+  { when: 'Oct 2023 - Sep 2024', role: 'Engineer, Network Solutions', org: 'MillenniumIT ESP, Sri Lanka', desc: 'Designed, deployed, and troubleshot large-scale enterprise networks across Cisco, Fortinet, Dell EMC, Huawei, Juniper, and Aruba stacks.', stack: 'Cisco, Fortinet, Juniper, Huawei, Aruba' },
+  { when: 'Feb 2022 - Aug 2024', role: 'Automation Developer (Node-RED)', org: 'Fiverr · Freelance · Remote', desc: 'Node-RED workflows for IoT data collection and system integration. REST/MQTT/webhook integrations, custom dashboards, modular flow templates.', stack: 'Node-RED, MongoDB, InfluxDB, MQTT, REST' },
+  { when: 'Aug 2023 - Oct 2023', role: 'Visiting Instructor', org: 'University of Moratuwa, Sri Lanka', desc: '', stack: '' },
+  { when: 'Jan 2022 - Jun 2022', role: 'Engineering Trainee', org: 'Sri Lanka Telecom', desc: 'Fiber splicing & OTDR verification, ADSL/FTTH provisioning, WDM/MPLS L2/L3 VPNs, MSAN and eNodeB maintenance.', stack: 'OTDR, TCP/IP, WDM, MPLS' },
 ];
 
 const EDUCATION = [
   { when: 'Current', role: 'MSc Artificial Intelligence & Data Science', org: 'Heinrich Heine University Düsseldorf, Germany', desc: 'Focus: NLP, dialogue systems, preference optimisation, deep learning.', stack: '' },
-  { when: 'Graduated', role: 'BSc Engineering — Electronics & Telecommunication', org: 'University of Moratuwa, Sri Lanka', desc: 'Focus: digital design, embedded systems, IoT, signal processing.', stack: '' },
+  { when: 'Graduated', role: 'BSc Engineering: Electronics & Telecommunication', org: 'University of Moratuwa, Sri Lanka', desc: 'Focus: digital design, embedded systems, IoT, signal processing.', stack: '' },
 ];
 
 const SKILLS = [
@@ -873,7 +873,7 @@ const termBtn  = document.getElementById('terminalBtn');
 
 const saved = localStorage.getItem('anjanamb-theme') || 'dark';
 if (saved === 'light') document.body.classList.add('light');
-// Terminal mode is NOT auto-restored — user opts in via button each session.
+// Terminal mode is NOT auto-restored; user opts in via button each session.
 // (Auto-restore would skip the boot sequence and feel less special.)
 
 themeBtn.addEventListener('click', () => {
@@ -1075,7 +1075,7 @@ const COMMANDS = {
       ['clear',             'clear the output (or Ctrl+L)'],
       ['exit',              'leave the matrix'],
     ];
-    items.forEach(([c, d]) => out(`  ${c.padEnd(20)} — ${d}`));
+    items.forEach(([c, d]) => out(`  ${c.padEnd(20)} : ${d}`));
     out('Hint: there is a konami code. ↑↑↓↓←→←→BA');
   },
   whoami: () => {
@@ -1113,7 +1113,7 @@ const COMMANDS = {
     out(`  timezone    ${tz}`);
     out(`  screen      ${window.screen.width}×${window.screen.height} @ ${window.devicePixelRatio}x`);
     out(`  language    ${navigator.language}`);
-    out('Don\'t worry — none of this is logged. It\'s your own browser asking.', 'ok');
+    out('Don\'t worry, none of this is logged. It\'s your own browser asking.', 'ok');
   },
   theme: () => { themeBtn.click(); },
   matrix: () => {
@@ -1130,7 +1130,7 @@ const COMMANDS = {
       '[+] Pivoting through 0xCAFEBABE................',
       '[+] Exfiltrating /etc/shadow...................',
       '[!] ACCESS GRANTED. Drop the mic.',
-      '[i] (just kidding — this is a static html page)',
+      '[i] (just kidding, this is a static html page)',
     ];
     let i = 0;
     const t = setInterval(() => {
@@ -1190,7 +1190,7 @@ function runCommand(raw) {
   const [cmd, ...args] = trimmed.split(/\s+/);
   const handler = COMMANDS[cmd.toLowerCase()];
   if (handler) handler(args.join(' '));
-  else out(`command not found: ${cmd} — try \`help\``, 'err');
+  else out(`command not found: ${cmd}. try \`help\``, 'err');
 }
 
 cliInput.addEventListener('keydown', (e) => {
@@ -1263,7 +1263,7 @@ const banner = `
 
 %c👀 Hey, fellow dev. Welcome.
 
-%cYou poked the inspector — respect. There's a CLI in terminal mode
+%cYou poked the inspector. Respect. There's a CLI in terminal mode
 (top-right ▮ terminal button). Try \`help\`, \`visitor\`, or the
 Konami code: ↑↑↓↓←→←→BA
 
