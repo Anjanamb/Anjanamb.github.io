@@ -740,6 +740,14 @@
 // ============================================
 const PROJECTS = [
   {
+    name: 'HN AI/ML Knowledge Graph (LangChain + Ollama + cytoscape.js)',
+    date: '2026',
+    desc: 'Public-facing interactive knowledge graph of the Hacker News AI/ML landscape. Typed NER (org / model / tool / concept) via local llama3.1:8b through LangChain over ~240 stories, alias normalisation collapses model / plural variants, NetworkX co-mention graph with 172 entity nodes and 244 weighted edges after pruning, Louvain community detection assigns a top-8 colour palette. Static cytoscape.js viewer with a COSE layout, click-to-highlight-neighbourhood, search box, and a sidebar that lists the source HN threads for any entity you click. Five executed Jupyter notebooks. Live viewer served from GitHub Pages.',
+    tags: ['LangChain', 'Ollama', 'NetworkX', 'Louvain', 'cytoscape.js', 'NLP'],
+    repo: 'https://github.com/Anjanamb/hn-knowledge-graph',
+    demo: 'https://anjanamb.github.io/hn-knowledge-graph/'
+  },
+  {
     name: 'HN AI/ML Trend Agent (LangGraph + Ollama)',
     date: '2026',
     desc: 'Stateful LangGraph agent that ingests Hacker News AI/ML stories, classifies them into seven subtopics, embeds and clusters them with sentence-transformers, and produces a trend report with a conditional drill-down node that only fires when a category swings meaningfully vs the previous window. Silver labels via qwen2.5:14b (Ollama) with a Claude spot-check for the accuracy ceiling; TF-IDF baseline 43.3% vs local llama3.1:8b classifier 62.7% on the held-out test set. LangChain for prompting, LangGraph for the state machine, KMeans + HDBSCAN for cluster discovery, entirely offline on Ollama.',
