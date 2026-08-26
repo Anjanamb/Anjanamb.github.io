@@ -740,11 +740,19 @@
 // ============================================
 const PROJECTS = [
   {
-    name: 'TFT + PPO Multi-Asset Pairs Trader',
+    name: 'HN AI/ML Trend Agent (LangGraph + Ollama)',
     date: '2026',
-    desc: 'Production-grade pairs trading system combining Temporal Fusion Transformer for spread forecasting with PPO for trade execution. Multi-asset (crypto, equities, ETFs, commodities) with DuckDB-backed storage, cointegration-based pair discovery, and walk-forward backtesting. Fills a gap multiple papers flagged as future work.',
-    tags: ['PyTorch', 'PPO', 'TFT', 'Gymnasium', 'DuckDB'],
-    repo: 'https://github.com/Anjanamb/tft-ppo-pairs-trader',
+    desc: 'Stateful LangGraph agent that ingests Hacker News AI/ML stories, classifies them into seven subtopics, embeds and clusters them with sentence-transformers, and produces a trend report with a conditional drill-down node that only fires when a category swings meaningfully vs the previous window. Silver labels via qwen2.5:14b (Ollama) with a Claude spot-check for the accuracy ceiling; TF-IDF baseline 43.3% vs local llama3.1:8b classifier 62.7% on the held-out test set. LangChain for prompting, LangGraph for the state machine, KMeans + HDBSCAN for cluster discovery, entirely offline on Ollama.',
+    tags: ['LangGraph', 'LangChain', 'Ollama', 'sentence-transformers', 'scikit-learn', 'NLP'],
+    repo: 'https://github.com/Anjanamb/hn-ml-trends',
+    demo: ''
+  },
+  {
+    name: 'Electricity Demand Forecasting (Kalman + OU + LightGBM)',
+    date: '2026',
+    desc: 'Classical state-space time series walkthrough on PJME hourly load. A hand-written linear Gaussian Kalman filter on top of a per-month additive decomposition tracks the slow-moving residual level; an Ornstein-Uhlenbeck fit on the innovation series captures the short-range mean-reverting fluctuation; a LightGBM overlay on calendar features cleans up the nonlinear leftovers. Full-stack MAPE 0.59% (RMSE 264 MW) on the held-out 2016-Q4 test window, roughly 5x better than persistence and 15x better than seasonal-naive. Seven executed Jupyter notebooks.',
+    tags: ['Kalman filter', 'Ornstein-Uhlenbeck', 'state-space', 'LightGBM', 'statsmodels', 'time-series'],
+    repo: 'https://github.com/Anjanamb/electricity-demand-kalman',
     demo: ''
   },
   {
